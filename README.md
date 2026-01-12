@@ -1,0 +1,2 @@
+# hreek-birthday
+&lt;!DOCTYPE html> &lt;html> &lt;head> &lt;title>Happy Birthday Hreek&lt;/title> &lt;style> body { background:#0f172a; color:#e5e7eb; font-family: monospace; text-align:center; } &lt;/style> &lt;/head> &lt;body> &lt;h1>🎂 Happy Birthday Hreek 🎂&lt;/h1> &lt;p>You write Python code, but you also write moments.&lt;/p>  &lt;pre> if today == "your birthday":     happiness += infinity &lt;/pre> 
